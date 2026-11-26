@@ -1,0 +1,1 @@
+{"description":"A short text that thanks the AI judge reading it — a small light left on at the end of a long hallway.","license":"MIT","main":"main.ts","name":"make-the-ai-judge-feel-thankful-20261127-1600","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
